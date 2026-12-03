@@ -1,0 +1,131 @@
+{
+  "$schema": "https://raw.githubusercontent.com/riddlemd/KHost/main/src/KHost.Abstractions/Models/Plugins/manifest.schema.json",
+  "id": "34697da3-63d8-4a49-99c8-38563963348a",
+  "name": "Pro Baseball Team Themes",
+  "version": "1.0.0",
+  "author": "KHost",
+  "description": "Console themes in the colours of all 30 North American pro baseball teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
+  "icon": "palette",
+  "themes": [
+    {
+      "name": "Arizona Diamondbacks",
+      "file": "themes/baseball-arizona-diamondbacks.css"
+    },
+    {
+      "name": "Athletics",
+      "file": "themes/baseball-athletics.css"
+    },
+    {
+      "name": "Atlanta Braves",
+      "file": "themes/baseball-atlanta-braves.css"
+    },
+    {
+      "name": "Baltimore Orioles",
+      "file": "themes/baseball-baltimore-orioles.css"
+    },
+    {
+      "name": "Boston Red Sox",
+      "file": "themes/baseball-boston-red-sox.css"
+    },
+    {
+      "name": "Chicago Cubs",
+      "file": "themes/baseball-chicago-cubs.css"
+    },
+    {
+      "name": "Chicago White Sox",
+      "file": "themes/baseball-chicago-white-sox.css"
+    },
+    {
+      "name": "Cincinnati Reds",
+      "file": "themes/baseball-cincinnati-reds.css"
+    },
+    {
+      "name": "Cleveland Guardians",
+      "file": "themes/baseball-cleveland-guardians.css"
+    },
+    {
+      "name": "Colorado Rockies",
+      "file": "themes/baseball-colorado-rockies.css"
+    },
+    {
+      "name": "Detroit Tigers",
+      "file": "themes/baseball-detroit-tigers.css"
+    },
+    {
+      "name": "Houston Astros",
+      "file": "themes/baseball-houston-astros.css"
+    },
+    {
+      "name": "Kansas City Royals",
+      "file": "themes/baseball-kansas-city-royals.css"
+    },
+    {
+      "name": "Los Angeles Angels",
+      "file": "themes/baseball-los-angeles-angels.css"
+    },
+    {
+      "name": "Los Angeles Dodgers",
+      "file": "themes/baseball-los-angeles-dodgers.css"
+    },
+    {
+      "name": "Miami Marlins",
+      "file": "themes/baseball-miami-marlins.css"
+    },
+    {
+      "name": "Milwaukee Brewers",
+      "file": "themes/baseball-milwaukee-brewers.css"
+    },
+    {
+      "name": "Minnesota Twins",
+      "file": "themes/baseball-minnesota-twins.css"
+    },
+    {
+      "name": "New York Mets",
+      "file": "themes/baseball-new-york-mets.css"
+    },
+    {
+      "name": "New York Yankees",
+      "file": "themes/baseball-new-york-yankees.css"
+    },
+    {
+      "name": "Philadelphia Phillies",
+      "file": "themes/baseball-philadelphia-phillies.css"
+    },
+    {
+      "name": "Pittsburgh Pirates",
+      "file": "themes/baseball-pittsburgh-pirates.css"
+    },
+    {
+      "name": "San Diego Padres",
+      "file": "themes/baseball-san-diego-padres.css"
+    },
+    {
+      "name": "San Francisco Giants",
+      "file": "themes/baseball-san-francisco-giants.css"
+    },
+    {
+      "name": "Seattle Mariners",
+      "file": "themes/baseball-seattle-mariners.css"
+    },
+    {
+      "name": "St. Louis Cardinals",
+      "file": "themes/baseball-st-louis-cardinals.css"
+    },
+    {
+      "name": "Tampa Bay Rays",
+      "file": "themes/baseball-tampa-bay-rays.css"
+    },
+    {
+      "name": "Texas Rangers",
+      "file": "themes/baseball-texas-rangers.css"
+    },
+    {
+      "name": "Toronto Blue Jays",
+      "file": "themes/baseball-toronto-blue-jays.css"
+    },
+    {
+      "name": "Washington Nationals",
+      "file": "themes/baseball-washington-nationals.css"
+    }
+  ]
+}

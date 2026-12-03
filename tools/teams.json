@@ -1,0 +1,50 @@
+{
+  "plugin": {
+    "id": "34697da3-63d8-4a49-99c8-38563963348a",
+    "name": "Pro Baseball Team Themes",
+    "version": "1.0.0",
+    "author": "KHost",
+    "description": "Console themes in the colours of all 30 North American pro baseball teams. An unofficial fan pack, not affiliated with or endorsed by any league or team.",
+    "icon": "palette"
+  },
+  "prefix": "baseball",
+  "teamCount": 30,
+  "source": "Team colours from jimniels/teamcolors (github.com/jimniels/teamcolors) and teamcolorcodes.com, updated for current names and palettes (Athletics, Cleveland Guardians, the Padres' brown and gold, the Brewers' ball-in-glove navy and gold).",
+  "roles": {
+    "dark": "The team's darkest colour: it tints the backgrounds. Black teams lean on their primary's hue instead.",
+    "primary": "Buttons, selections and the playing song. Lightened as needed to read on the dark background.",
+    "accent": "Links, badges and highlights. Lightened as needed in the same way."
+  },
+  "teams": [
+    { "id": "baseball-arizona-diamondbacks",     "name": "Arizona Diamondbacks",   "dark": "#000000", "primary": "#A71930", "accent": "#E3D4AD" },
+    { "id": "baseball-athletics",                "name": "Athletics",              "dark": "#003831", "primary": "#003831", "accent": "#EFB21E" },
+    { "id": "baseball-atlanta-braves",           "name": "Atlanta Braves",         "dark": "#13274F", "primary": "#CE1141", "accent": "#EAAA00" },
+    { "id": "baseball-baltimore-orioles",        "name": "Baltimore Orioles",      "dark": "#000000", "primary": "#DF4601", "accent": "#FFFFFF" },
+    { "id": "baseball-boston-red-sox",           "name": "Boston Red Sox",         "dark": "#0C2340", "primary": "#BD3039", "accent": "#FFFFFF" },
+    { "id": "baseball-chicago-cubs",             "name": "Chicago Cubs",           "dark": "#0E3386", "primary": "#0E3386", "accent": "#CC3433" },
+    { "id": "baseball-chicago-white-sox",        "name": "Chicago White Sox",      "dark": "#000000", "primary": "#C4CED4", "accent": "#FFFFFF" },
+    { "id": "baseball-cincinnati-reds",          "name": "Cincinnati Reds",        "dark": "#000000", "primary": "#C6011F", "accent": "#FFFFFF" },
+    { "id": "baseball-cleveland-guardians",      "name": "Cleveland Guardians",    "dark": "#00385D", "primary": "#E50022", "accent": "#FFFFFF" },
+    { "id": "baseball-colorado-rockies",         "name": "Colorado Rockies",       "dark": "#333366", "primary": "#333366", "accent": "#C4CED4" },
+    { "id": "baseball-detroit-tigers",           "name": "Detroit Tigers",         "dark": "#0C2340", "primary": "#FA4616", "accent": "#FFFFFF" },
+    { "id": "baseball-houston-astros",           "name": "Houston Astros",         "dark": "#002D62", "primary": "#EB6E1F", "accent": "#F4911E" },
+    { "id": "baseball-kansas-city-royals",       "name": "Kansas City Royals",     "dark": "#004687", "primary": "#004687", "accent": "#BD9B60" },
+    { "id": "baseball-los-angeles-angels",       "name": "Los Angeles Angels",     "dark": "#003263", "primary": "#BA0021", "accent": "#C4CED4" },
+    { "id": "baseball-los-angeles-dodgers",      "name": "Los Angeles Dodgers",    "dark": "#005A9C", "primary": "#005A9C", "accent": "#EF3E42" },
+    { "id": "baseball-miami-marlins",            "name": "Miami Marlins",          "dark": "#000000", "primary": "#00A3E0", "accent": "#EF3340" },
+    { "id": "baseball-milwaukee-brewers",        "name": "Milwaukee Brewers",      "dark": "#12284B", "primary": "#FFC52F", "accent": "#12284B" },
+    { "id": "baseball-minnesota-twins",          "name": "Minnesota Twins",        "dark": "#002B5C", "primary": "#D31145", "accent": "#B9975B" },
+    { "id": "baseball-new-york-mets",            "name": "New York Mets",          "dark": "#002D72", "primary": "#FF5910", "accent": "#002D72" },
+    { "id": "baseball-new-york-yankees",         "name": "New York Yankees",       "dark": "#0C2340", "primary": "#0C2340", "accent": "#C4CED4" },
+    { "id": "baseball-philadelphia-phillies",    "name": "Philadelphia Phillies",  "dark": "#002D72", "primary": "#E81828", "accent": "#FFFFFF" },
+    { "id": "baseball-pittsburgh-pirates",       "name": "Pittsburgh Pirates",     "dark": "#000000", "primary": "#FDB827", "accent": "#FFFFFF" },
+    { "id": "baseball-san-diego-padres",         "name": "San Diego Padres",       "dark": "#2F241D", "primary": "#FFC425", "accent": "#2F241D" },
+    { "id": "baseball-san-francisco-giants",     "name": "San Francisco Giants",   "dark": "#000000", "primary": "#FD5A1E", "accent": "#EFD19F" },
+    { "id": "baseball-seattle-mariners",         "name": "Seattle Mariners",       "dark": "#0C2C56", "primary": "#005C5C", "accent": "#C4CED4" },
+    { "id": "baseball-st-louis-cardinals",       "name": "St. Louis Cardinals",    "dark": "#0C2340", "primary": "#C41E3A", "accent": "#FEDB00" },
+    { "id": "baseball-tampa-bay-rays",           "name": "Tampa Bay Rays",         "dark": "#092C5C", "primary": "#8FBCE6", "accent": "#F5D130" },
+    { "id": "baseball-texas-rangers",            "name": "Texas Rangers",          "dark": "#003278", "primary": "#C0111F", "accent": "#FFFFFF" },
+    { "id": "baseball-toronto-blue-jays",        "name": "Toronto Blue Jays",      "dark": "#1D2D5C", "primary": "#134A8E", "accent": "#E8291C" },
+    { "id": "baseball-washington-nationals",     "name": "Washington Nationals",   "dark": "#14225A", "primary": "#AB0003", "accent": "#FFFFFF" }
+  ]
+}
